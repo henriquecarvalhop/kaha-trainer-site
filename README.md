@@ -50,6 +50,11 @@ tiku/terms/{en,es,pt-br}/            Tiku — Termos de Uso (EULA da Apple + reg
                                      de conteúdo das competições + prêmios)
 tiku/support/{en,es,pt-br}/          Tiku — Suporte. Sem anúncios: sem user-privacy.
 
+manman/index.html                    Mànmàn — página simples (inglês + pt/es)
+manman/privacy/{en,es,pt-br}/        Mànmàn — Política de Privacidade (iOS, Android e web)
+manman/support/{en,es,pt-br}/        Mànmàn — Suporte (termos: EULA da Apple).
+                                     Sem anúncios: sem user-privacy.
+
 _redirects                           redirecionamentos (Netlify)
 vercel.json                          os mesmos redirecionamentos (Vercel)
 ```
@@ -138,6 +143,21 @@ O menu do Nanita no cabeçalho existe só nas páginas de `gravidez/`.
 
 As páginas do Tiku saem de um gerador (texto dos 3 idiomas num arquivo só); ao
 mudar o app, conferir que os caminhos citados (Perfil › …) continuam certos.
+
+### Mànmàn (flashcards de mandarim; iOS, Android e manman.com.br)
+
+| campo | URL |
+|---|---|
+| Política de privacidade (Inglês EUA) | `https://kahatrainer.com/manman/privacy/en` |
+| Política de privacidade (Espanhol) | `https://kahatrainer.com/manman/privacy/es` |
+| Política de privacidade (Português BR) | `https://kahatrainer.com/manman/privacy/pt-br` |
+| URL de suporte | `https://kahatrainer.com/manman/support/en` (`/es`, `/pt-br`) |
+| Exclusão de conta (Google Play) | `https://kahatrainer.com/manman/support/en/#delete-account` |
+| URL de marketing | `https://kahatrainer.com/manman/` |
+
+O app iOS abre as versões `pt-br/` (com barra no fim). A política descreve a
+Turma como ela é hoje (todos com conta veem o placar); quando a Turma passar a
+ser por amizade, atualizar a seção 2.4 nos 3 idiomas.
 
 Os apps abrem as mesmas páginas por `LegalLinks.swift`, que monta
 `base/documento/idioma`.

@@ -56,6 +56,10 @@
     { "source": "/tiku/privacy/pt-BR", "destination": "/tiku/privacy/pt-br", "permanent": true },
     { "source": "/tiku/terms/pt-BR", "destination": "/tiku/terms/pt-br", "permanent": true },
     { "source": "/tiku/support/pt-BR", "destination": "/tiku/support/pt-br", "permanent": true },
+    { "source": "/manman/privacy", "destination": "/manman/privacy/en" },
+    { "source": "/manman/support", "destination": "/manman/support/en" },
+    { "source": "/manman/privacy/pt-BR", "destination": "/manman/privacy/pt-br", "permanent": true },
+    { "source": "/manman/support/pt-BR", "destination": "/manman/support/pt-br", "permanent": true },
     { "source": "/pets/p/:code([A-Za-z0-9-]{6,12})", "destination": "/pets/p/?c=:code" }
   ]
 }

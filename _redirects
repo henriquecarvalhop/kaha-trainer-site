@@ -73,3 +73,9 @@
 /tiku/privacy/pt-BR  /tiku/privacy/pt-br     301
 /tiku/terms/pt-BR    /tiku/terms/pt-br       301
 /tiku/support/pt-BR  /tiku/support/pt-br     301
+
+# Mànmàn (mandarim): privacidade e suporte (termos: o EULA padrão da Apple).
+/manman/privacy        /manman/privacy/en        302
+/manman/support        /manman/support/en        302
+/manman/privacy/pt-BR  /manman/privacy/pt-br     301
+/manman/support/pt-BR  /manman/support/pt-br     301
