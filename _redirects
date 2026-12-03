@@ -58,13 +58,15 @@
 # QR de pet perdido: /pets/p/CÓDIGO -> /pets/p/?c=CÓDIGO
 /pets/p/:code        /pets/p/?c=:code        302
 
-# Lumbre: mesmos documentos, debaixo de /sexlife (termos: o EULA padrão da Apple).
+# Lumbre: mesmos documentos, debaixo de /sexlife, com termos próprios (no iPhone, também o EULA da Apple).
 /sexlife/privacy        /sexlife/privacy/en        302
 /sexlife/user-privacy   /sexlife/user-privacy/en   302
 /sexlife/support        /sexlife/support/en        302
+/sexlife/terms          /sexlife/terms/en          302
 /sexlife/privacy/pt-BR        /sexlife/privacy/pt-br        301
 /sexlife/user-privacy/pt-BR   /sexlife/user-privacy/pt-br   301
 /sexlife/support/pt-BR        /sexlife/support/pt-br        301
+/sexlife/terms/pt-BR          /sexlife/terms/pt-br          301
 
 # Tiku (hábitos): privacidade, termos próprios (EULA da Apple + regras de conteúdo) e suporte.
 /tiku/privacy        /tiku/privacy/en        302

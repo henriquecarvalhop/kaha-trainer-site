@@ -40,7 +40,11 @@ gravidez/terms/{en,es,pt-br}/        Nanita — Termos de Uso (EULA da Apple +
 sexlife/index.html                   Lumbre — página simples (inglês + pt/es)
 sexlife/privacy/{en,es,pt-br}/       Lumbre — Política de Privacidade
 sexlife/user-privacy/{en,es,pt-br}/  Lumbre — Suas escolhas de privacidade
-sexlife/support/{en,es,pt-br}/       Lumbre — Suporte (termos: EULA da Apple)
+sexlife/support/{en,es,pt-br}/       Lumbre — Suporte
+sexlife/terms/{en,es,pt-br}/         Lumbre — Termos de Uso (18+, consentimento,
+                                     aviso médico, conexão com o par e Lumbre Plus;
+                                     no iPhone vale também o EULA da Apple). É para
+                                     onde aponta o `LegalLinks.kt` do Android.
                                      App 18+: cabeçalho próprio, sem menu dos
                                      outros apps, sem link na home e `noindex`.
 
